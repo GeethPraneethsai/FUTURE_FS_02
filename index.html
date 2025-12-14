@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RedStore | Ecommerce Website</title>
+
+  <!-- Main styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome (icons) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity=""
+    crossorigin="anonymous"
+  >
+</head>
+<body>
+
+  <!-- Header / Hero -->
+  <header class="header">
+    <div class="container">
+      <div class="navbar">
+        <div class="logo">
+          <a href="index.html">
+            <img src="images/logo.png" width="125" alt="RedStore logo">
+          </a>
+        </div>
+
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="account.html">Account</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-link" aria-label="View cart">
+          <img src="images/cart.png" width="30" height="30" alt="Cart">
+        </a>
+
+        <button class="menu-icon" aria-label="Toggle menu">
+          <img src="images/menu.png" alt="Menu">
+        </button>
+      </div>
+
+      <div class="row hero">
+        <div class="col-2">
+          <h1>Give Your Workout<br> A New Style!</h1>
+          <p>
+            Success means growing through challenges, staying consistent with your efforts,
+            and becoming a better version of yourself each day.
+          </p>
+          <a href="products.html" class="btn">Explore Now &rarr;</a>
+        </div>
+        <div class="col-2 hero-image">
+          <img src="images/k2.png" alt="Athletic wear model">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Featured categories -->
+  <section class="categories" aria-label="Featured categories">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-3">
+          <img src="images/category-1.jpg" alt="Sports shoes">
+        </div>
+        <div class="col-3">
+          <img src="images/category-2.jpg" alt="Casual wear">
+        </div>
+        <div class="col-3">
+          <img src="images/category-3.jpg" alt="Accessories">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="small-container" aria-label="Products">
+    <h2 class="title">Featured Products</h2>
+    <div class="row">
+      <div class="col-4">
+        <a href="product-details.html">
+          <img src="images/product-1.jpg" alt="Red Printed T-Shirt">
+        </a>
+        <h4><a href="product-details.html">Red Printed T-Shirt</a></h4>
+        <div class="rating">
+          ★★★★☆
+        </div>
+        <p>₹599</p>
+      </div>
+
+      <div class="col-4">
+        <img src="images/product-2.jpg" alt="Black Glide Runner Shoes">
+        <h4>Black Glide Runner</h4>
+        <div class="rating">★★★★☆</div>
+        <p>₹999</p>
+      </div>
+
+      <div class="col-4">
+        <img src="images/product-3.jpg" alt="Grey Track Pant">
+        <h4>Grey Track Pant</h4>
+        <div class="rating">★★⯪☆☆</div>
+        <p>₹699</p>
+      </div>
+
+      <div class="col-4">
+        <img src="images/product-4.jpg" alt="Navy Blue T-shirt">
+        <h4>Navy Blue T-shirt</h4>
+        <div class="rating">★★★⯪☆</div>
+        <p>₹599</p>
+      </div>
+    </div>
+
+    <!-- Latest products -->
+    <h2 class="title">Latest Products</h2>
+    <div class="row">
+      <div class="col-4">
+        <img src="images/product-5.jpg" alt="Streetwear sneaker">
+        <h4>Streetwear Sneaker</h4>
+        <div class="rating">★★★★☆</div>
+        <p>₹899</p>
+      </div>
+      <div class="col-4">
+        <img src="images/product-6.jpg" alt="Black Puma T-shirt">
+        <h4>Black Puma T-shirt</h4>
+        <div class="rating">★★★★☆</div>
+        <p>₹1299</p>
+      </div>
+      <div class="col-4">
+        <img src="images/product-7.jpg" alt="HRX socks">
+        <h4>HRX Socks</h4>
+        <div class="rating">★★⯪☆☆</div>
+        <p>₹349</p>
+      </div>
+      <div class="col-4">
+        <img src="images/product-8.jpg" alt="Black Fossil watch">
+        <h4>Black Fossil Watch</h4>
+        <div class="rating">★★★⯪☆</div>
+        <p>₹1899</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-4">
+        <img src="images/product-9.jpg" alt="Ragster analog watch">
+        <h4>Ragster Analog Watch</h4>
+        <div class="rating">★★★★☆</div>
+        <p>₹999</p>
+      </div>
+      <div class="col-4">
+        <img src="images/product-10.jpg" alt="X sneaker">
+        <h4>X Sneaker</h4>
+        <div class="rating">★★★★☆</div>
+        <p>₹799</p>
+      </div>
+      <div class="col-4">
+        <img src="images/product-11.jpg" alt="Grey soft wear">
+        <h4>Grey Soft Wear</h4>
+        <div class="rating">★★⯪☆☆</div>
+        <p>₹799</p>
+      </div>
+      <div class="col-4">
+        <img src="images/product-12.jpg" alt="Black track pant">
+        <h4>Black Track Pant</h4>
+        <div class="rating">★★★⯪☆</div>
+        <p>₹899</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offer -->
+  <section class="offer" aria-label="Special offer">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-2">
+          <img src="images/exclusive.png" alt="Smart Band 4">
+        </div>
+        <div class="col-2">
+          <p>Exclusively Available on RedStore</p>
+          <h1>Smart Band 4</h1>
+          <small>
+            The Mi Smart Band 4 features a larger AMOLED color full-touch display
+            with adjustable brightness, so everything is clear as can be.
+          </small>
+          <a href="products.html" class="btn">Buy Now &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonial" aria-label="Customer testimonials">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-3">
+          <p>
+            Smart Band 4 features a 0.78-inch OLED touchscreen and heart rate monitoring
+            for tracking steps, sleep, and activities. It offers up to 20 days of battery
+            life and 5ATM water resistance, ideal for daily fitness.
+          </p>
+          <div class="rating">★★⯪☆☆</div>
+          <img src="images/user-1.png" alt="Photo of Sean Parker">
+          <h3>Sean Parker</h3>
+        </div>
+
+        <div class="col-3">
+          <p>
+            Smart Band 4 keeps you motivated with accurate tracking and long battery life,
+            so you can focus on your goals without constant charging.
+          </p>
+          <div class="rating">★★⯪☆☆</div>
+          <img src="images/user-2.png" alt="Photo of Mike">
+          <h3>Mike</h3>
+        </div>
+
+        <div class="col-3">
+          <p>
+            With water resistance and multiple activity modes, Smart Band 4 fits seamlessly
+            into both workouts and everyday routines.
+          </p>
+          <div class="rating">★★⯪☆☆</div>
+          <img src="images/user-3.png" alt="Photo of Joe">
+          <h3>Joe</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section class="brands" aria-label="Partner brands">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-5">
+          <img src="images/logo-godrej.png" alt="Godrej">
+        </div>
+        <div class="col-5">
+          <img src="images/logo-oppo.png" alt="Oppo">
+        </div>
+        <div class="col-5">
+          <img src="images/logo-coca-cola.png" alt="Coca-Cola">
+        </div>
+        <div class="col-5">
+          <img src="images/logo-paypal.png" alt="PayPal">
+        </div>
+        <div class="col-5">
+          <img src="images/logo-philips.png" alt="Philips">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="footer-col-1">
+          <h3>Download Our App</h3>
+          <p>Download the app for Android and iOS mobile phones.</p>
+        </div>
+
+        <div class="footer-col-1 logo-col">
+          <img src="images/logo-white.png" alt="RedStore white logo">
+          <p>
+            Our purpose is to sustainably make the pleasure and benefits of sports
+            accessible to many.
+          </p>
+        </div>
+
+        <div class="footer-col-2">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="#">Coupons</a></li>
+            <li><a href="#">Blog Post</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Join Affiliate</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col-4">
+          <h3>Follow Us</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr>
+      <p class="copyright">
+        &copy; 2025 GeethPraneethsai. All rights reserved.
+      </p>
+    </div>
+  </footer>
+<!-- Main Script -->
+<script>
+// ====== MOBILE MENU TOGGLE ======
+const menuIcon = document.querySelector(".menu-icon");
+const navList = document.querySelector("nav ul");
+
+if (menuIcon && navList) {
+  menuIcon.addEventListener("click", () => {
+    navList.classList.toggle("active");
+  });
+}
+
+// ====== LOGIN / REGISTER TOGGLE (account.html) ======
+const loginTab = document.getElementById("login-tab");
+const registerTab = document.getElementById("register-tab");
+const loginForm = document.getElementById("LoginForm");
+const regForm = document.getElementById("RegForm");
+const indicator = document.getElementById("indicator");
+
+if (loginTab && registerTab && loginForm && regForm && indicator) {
+  loginForm.style.display = "block";
+  regForm.style.display = "none";
+
+  loginTab.onclick = () => {
+    loginForm.style.display = "block";
+    regForm.style.display = "none";
+    indicator.style.transform = "translateX(0)";
+  };
+
+  registerTab.onclick = () => {
+    loginForm.style.display = "none";
+    regForm.style.display = "block";
+    indicator.style.transform = "translateX(100%)";
+  };
+}
+
+// ====== PRODUCT GALLERY SWITCH (product-details.html) ======
+const ProductImg = document.getElementById("ProductImg");
+const SmallImgs = document.getElementsByClassName("small-img");
+
+if (ProductImg && SmallImgs.length > 0) {
+  Array.from(SmallImgs).forEach(img => {
+    img.addEventListener("click", function () {
+      ProductImg.src = this.src;
+    });
+  });
+}
+</script>
+</body>
+</html>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Printed T-Shirt - RedStore</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  >
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="navbar">
+        <div class="logo">
+          <a href="index.html">
+            <img src="images/logo.png" width="125" alt="RedStore logo">
+          </a>
+        </div>
+
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="account.html">Account</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-link" aria-label="View cart">
+          <img src="images/cart.png" width="30" height="30" alt="Cart">
+        </a>
+
+        <button class="menu-icon" aria-label="Toggle menu">
+          <img src="images/menu.png" alt="Menu">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Single product section -->
+  <main>
+    <section class="small-container single-product">
+      <div class="row">
+        <!-- Product gallery -->
+        <div class="col-2">
+          <img src="images/gallery-1.jpg" width="100%" id="ProductImg" alt="Red printed t-shirt front view">
+
+          <div class="small-img-row">
+            <div class="small-img-col">
+              <img src="images/gallery-1.jpg" width="100%" class="small-img" alt="Red printed t-shirt front">
+            </div>
+            <div class="small-img-col">
+              <img src="images/gallery-2.jpg" width="100%" class="small-img" alt="Red printed t-shirt back">
+            </div>
+            <div class="small-img-col">
+              <img src="images/gallery-3.jpg" width="100%" class="small-img" alt="Red printed t-shirt close-up">
+            </div>
+            <div class="small-img-col">
+              <img src="images/gallery-4.jpg" width="100%" class="small-img" alt="Red printed t-shirt styled">
+            </div>
+          </div>
+        </div>
+
+        <!-- Product info -->
+        <div class="col-2">
+          <p><a href="index.html">Home</a> / <a href="products.html">T-Shirts</a></p>
+          <h1>Red Printed T-Shirt</h1>
+          <h4>₹599</h4>
+
+          <select aria-label="Select size">
+            <option>Select Size</option>
+            <option>XXL</option>
+            <option>XL</option>
+            <option>Large</option>
+            <option>Medium</option>
+            <option>Small</option>
+          </select>
+
+          <input type="number" value="1" min="1">
+          <a href="cart.html" class="btn">Add To Cart</a>
+
+          <h3>Product Details</h3>
+          <br>
+          <p>
+            Crafted from soft, breathable 100% cotton, this regular-fit tee keeps you comfortable
+            all day with a classic crew neck and short sleeves. The mid-weight fabric offers the
+            right balance of durability and easy movement, making it perfect for everyday wear.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related products header -->
+    <section class="small-container">
+      <div class="row row-2">
+        <h2>Related Products</h2>
+        <a href="products.html"><p>View more</p></a>
+      </div>
+    </section>
+
+    <!-- Related products grid -->
+    <section class="small-container">
+      <div class="row">
+        <div class="col-4">
+          <img src="images/product-9.jpg" alt="Ragster analog watch">
+          <h4>Ragster Analog Watch</h4>
+          <div class="rating">★★★★☆</div>
+          <p>₹999</p>
+        </div>
+        <div class="col-4">
+          <img src="images/product-10.jpg" alt="X sneaker">
+          <h4>X Sneaker</h4>
+          <div class="rating">★★★★☆</div>
+          <p>₹799</p>
+        </div>
+        <div class="col-4">
+          <img src="images/product-11.jpg" alt="Grey soft wear">
+          <h4>Grey Soft Wear</h4>
+          <div class="rating">★★⯪☆☆</div>
+          <p>₹799</p>
+        </div>
+        <div class="col-4">
+          <img src="images/product-12.jpg" alt="Black track pant">
+          <h4>Black Track Pant</h4>
+          <div class="rating">★★★⯪☆</div>
+          <p>₹899</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="footer-col-1">
+          <h3>Download Our App</h3>
+          <p>Download the app for Android and iOS mobile phones.</p>
+        </div>
+
+        <div class="footer-col-1">
+          <img src="images/logo-white.png" alt="RedStore white logo">
+          <p>
+            Our purpose is to sustainably make the pleasure and benefits of sports
+            accessible to the many.
+          </p>
+        </div>
+
+        <div class="footer-col-2">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="#">Coupons</a></li>
+            <li><a href="#">Blog Post</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Join Affiliate</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col-4">
+          <h3>Follow Us</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr>
+      <p class="copyright">
+        &copy; 2025 GeethPraneethsai. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Gallery switch script -->
+  <script>
+    const ProductImg = document.getElementById("ProductImg");
+    const SmallImgs = document.getElementsByClassName("small-img");
+
+    for (let i = 0; i < SmallImgs.length; i++) {
+      SmallImgs[i].addEventListener("click", function () {
+        ProductImg.src = this.src;
+      });
+    }
+  </script>
+
+</body>
+</html>
